@@ -193,11 +193,13 @@ header nav .navigatie .contact::after {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: repeat(4, 1fr); /* ← Add this */
-    gap: .7rem;
+    gap: 3rem;
     margin-top: 3rem;
     width: 100%;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    padding-right: .7rem;
 }
-
 
 
 
@@ -206,10 +208,9 @@ header nav .navigatie .contact::after {
     grid-column: 2;
     grid-row: 1;
     padding-left: 2rem;
-    width: 100%;
-    height: 100%;
-    object-fit: contain; /* or cover if you want it to fully fill */
+    width: 16rem;
 }
+
 
 .inleiding .tekst1 {
     font-weight: 700;
@@ -228,19 +229,21 @@ header nav .navigatie .contact::after {
     grid-row: 4;
 }
 
+.inleiding .tekst3 {
+    font-weight: 700;
+    font-size: 1.3rem;
+    line-height: 1.6rem;
+    grid-column: 1/-1;
+    grid-row: 5;
+    margin-top: -2rem;
+}
+
 /* Default: desktop/tablet */
 .mobile-vid {
     display: none;
 }
 
-.desktop-vid {
-    display: block;
-    grid-column: 1;
-    grid-row: 1 / 4;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
+
 
 /* Mobile switches videos */
 @media (max-width: 786px) {
@@ -348,22 +351,21 @@ header nav .navigatie .contact::after {
 .inleiding {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(4, 1fr); 
-    gap: 0rem;
+    grid-template-rows: repeat(4, 1fr); /* ← Add this */
+    gap: 3rem;
     margin-top: 8rem;
-    padding-left: 2.5rem;
-    padding-right: 2.5rem;
     width: 100%;
+    margin-left: 2rem;
+    margin-right: 2rem;
+    padding-right: .7rem;
 }
 
-/* Make the video fill its grid box */
-.mobile-vid {
+.desktop-vid {
     grid-column: 1;
-    grid-row: 1 / 4;
-    width: 65%;
+    grid-rows: 1/3;
+    width: 27rem;
     height: auto;
-    object-fit: cover; /* fill the box */
-    
+    object-fit: cover;
     
 }
 
@@ -372,9 +374,7 @@ header nav .navigatie .contact::after {
     grid-column: 2;
     grid-row: 1;
     padding-left: 6rem;
-    width: 80%;
-    height: auto;
-    object-fit: contain; /* or cover if you want it to fully fill */
+    width: 22rem;
     padding-left: 4rem;
     margin-top: -4rem;
 }
@@ -386,9 +386,7 @@ header nav .navigatie .contact::after {
     grid-column: 2;
     grid-row: 2;
     max-width: 95%;
-    margin-top: 1.2rem;
-    padding-left: 4rem;
-     margin-top: -2rem;
+    margin-top: -1rem;
 }
 
 .inleiding .tekst2 {
@@ -398,11 +396,26 @@ header nav .navigatie .contact::after {
     grid-column: 2;
     grid-row: 3;
     max-width: 95%;
-    padding-left: 4rem;
-     margin-top: -2rem;
+    margin-top: -2rem;
+}
+
+
+
+
+
+.inleiding .tekst3 {
+    font-weight: 700;
+    font-size: 1.5rem;
+    line-height: 1.6rem;
+    grid-column: 2;
+    grid-row: 4;
+    max-width: 95%;
+    margin-top: -2rem;
 }
 
 }
+
+
 
 
 
@@ -440,16 +453,14 @@ header nav .navigatie .contact::after {
         bottom: 0.4rem;
     }
 
-
-
 .inleiding {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: repeat(4, 1fr); 
-    gap: 0rem;
-    margin-top: 12rem;
-    padding-left: 8rem;
-    padding-right: 8rem;
+    gap: 4rem;
+    margin-top: 10rem;
+    padding-left: 7rem;
+    padding-right: 7rem;
     width: 100%;
 }
 
@@ -457,7 +468,7 @@ header nav .navigatie .contact::after {
 .mobile-vid {
     grid-column: 1;
     grid-row: 1 / 4;
-    width: 45%;
+    width: 65%;
     height: auto;
     object-fit: cover; /* fill the box */
     
@@ -468,22 +479,21 @@ header nav .navigatie .contact::after {
 .museumtitel {
     grid-column: 2;
     grid-row: 1;
+    padding-left: 6rem;
     width: 80%;
     height: auto;
     object-fit: contain; /* or cover if you want it to fully fill */
-    padding-left: 9rem;
+    padding-left: 4rem;
     margin-top: -4rem;
 }
 
 .inleiding .tekst1 {
     font-weight: 700;
-    font-size: 1.3rem;
-    line-height: 1.4rem;
+    font-size: 1.2rem;
+    line-height: 1.3rem;
     grid-column: 2;
     grid-row: 2;
-    max-width: 95%;
     margin-top: 1.2rem;
-    padding-left: 4rem;
      margin-top: -1rem;
 }
 
@@ -494,7 +504,6 @@ header nav .navigatie .contact::after {
     grid-column: 2;
     grid-row: 3;
     max-width: 95%;
-    padding-left: 4rem;
      margin-top: -2.5rem;
 }
 
